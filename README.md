@@ -48,9 +48,4 @@ This project conducts an end-to-end **Exploratory Data Analysis (EDA)** on FedEx
 
 ## 📂 Project Structure
 
-```bash
-├── data/                  # Raw and cleaned dataset files
-├── notebooks/             # Google Colab / Jupyter Notebooks with step-by-step EDA
-├── visuals/               # Plots, charts, and dashboard screenshots
-├── README.md              # Project documentation
-└── requirements.txt       # Python dependencies
+
